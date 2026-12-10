@@ -1,0 +1,269 @@
+/* 1.RESET GENERALE */
+
+*{
+	margin:0;
+	padding: 0;	
+	box-sizing: border-box;
+}
+
+body{
+	font-family: 'segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+	color: #333;
+	background-color: #F4F7F6;
+}
+
+/* 2.NAVBAR: stile della barra di navigazione in alto */
+
+.navbar{
+	display: flex;
+	justify-content: space-between;
+	align-item: center;
+	padding: 20px 10%;
+	background-color: #003399;
+	box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+	position: sticky;
+	top: 0;
+	z-index: 100;
+}
+
+.logo{
+	font-size: 24px;
+	font-weight: bold;
+	color: #F4F5F7; /*Bianco Principale */
+}
+
+.nav-links{
+	display: flex;
+	list-style: none;
+}
+
+.nav-links li{
+	margin-left: 20px;
+}
+
+.nav-links a{
+	text-transform: uppercase;
+	text-decoration: none;
+	color: #F4F5F7;
+	font-weight: 600;
+	font-size: 14px;
+	transition: color 0.3s;	
+}
+
+.nav-links a:hover{
+	text-decoration: underline;
+}
+
+/* 3. HERO SECTION: Impostazione dell'impatto visivo principale  */
+
+.hero-section{
+	display: flex;
+	justify-content: center;
+	align-item: center;
+	background: #B81D24; /*sfumatura rossa cremisi intenso*/;
+	text-align: center;
+	padding: 0 20px;
+}
+
+.hero-content h1{
+	font-size: 48px;
+	color: #F9F9F9;
+	margin-bottom: 20px;
+}
+
+.hero-content p{
+	font-size: 18px;
+	color: #F9F9F9;
+	marign-bottom: 30px;
+	max-width: 600px;
+}
+
+/* 5.SEZIONE GRIGLIA & CARD */
+
+.cards-section{
+	padding: 60px 10%;
+	background-color: #F9F9F9;
+}
+
+.cards-section h2{
+	text-align: center;
+	color: #003399;
+}
+
+.cards-section h3{
+	text-align: center;
+	color: #003399;
+}
+
+.cards-section p{
+	color: #003399;
+}
+
+.cards-section li{
+	color: #003399;
+}
+
+.section-title{
+	text-align: center;
+	font-size: 32px;
+	color: #2C3E50;
+	margin-bottom: 40px;
+}
+
+/* la griglia: distribuisce le card in colonne automatiche adattive */
+.cards-grid{
+	display: grid;
+	grid-template-columns: repeat(autofit, minmax(280px, 1fr));
+	gap: 30px; /* Spazio tra le card */
+}
+
+/* stile della singola scheda */
+.card{
+	background-color: #F4F5F7;
+	border-radius: 10px;
+}
+
+/* Effetto al passaggio del mouse sulla card */
+.card:hover{
+	transform: translateY(-5px);
+	box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Contenuto testuale della card */
+.card-body{
+	padding: 25px;
+	text-align: center;
+	box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.card-body h3{
+	font-size: 20px;
+	color: #003399;
+	margin-bottom: 12px;
+}
+
+.card-body p{
+	font-size: 15px;
+	color: #003399;
+	line-height: 1.6;
+	margin-bottom: 20px;
+}
+
+/* TABELLA GARE */
+.gare{
+	display: flex;
+	justify-content: center;
+	align-item: center;
+}
+
+table{
+	border-collapse: collapse;
+	justify-content: center;
+}
+
+th, td{
+	border: 1px solid #003399;
+	color: #003399;
+	padding: 12px;
+}
+
+/* REGOLAMENTO GARE */
+.paragrafo{
+	text-decoration: underline;
+	color: #003399;
+	font-weight: bolder;
+}
+
+.sotto-paragrafo{
+	font-weight: bolder;
+	color: #003399;
+}
+
+/* 7.FOOTER */
+
+.site-footer{
+	background: #003399;
+	color: #FFFFFF;
+	padding: 60px 10% 20px 10%;
+	font-size: 14px;
+}
+
+.footer-container{
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+	gap: 40px;
+	padding-bottom:40px;
+	border-bottom: 1px solid #F4F5F7; /*linea di separazione sottile */
+}
+
+.footer-column h4{
+	font-size: 18px;
+	margin-bottom: 20px;
+	color: #FFFFFF; /* dettagli bianchi */
+}
+
+.footer-logo{
+	font-size: 24px;
+	font-weight: bold;
+	color:#FFFFFF;
+	display: block;
+	margin-bottom: 15px;
+}
+
+.footer-text{
+	color: #FFFFFF;
+	line-height: 1.6;
+	margin-bottom: 10px;
+}
+
+.footer-links{
+	list-style: none;
+}
+
+.footer-links li{
+	margin-bottom: 10px;
+}
+
+.footer-links a{
+	color: #FFFFFF;
+	text-decoration: none;
+	transition: color 0.2s;
+}
+
+.footer-links a:hover{
+	text-decoration: underline;
+}
+
+/* Barra inferiore dei crediti */
+
+.footer-bottom{
+	text-align: center;
+	padding-top: 20px;
+	color: #FFFFFF;
+	font-size: 13px;
+}
+
+.footer-bottom a{
+	text-decoration: none;
+	color: #FFFFFF;
+}
+
+.footer-bottom a:hover{
+	text-decoration: underline;
+}
+
+/* MOBILE REPONSIVE */
+
+@media(max-width: 768px){
+	.nav-links{
+		display: flex;
+		flex-direction: column;
+		list-style: none;
+	}
+
+	th, td{
+		padding: 7px;
+	}	
+	
+}
+
